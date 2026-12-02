@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Amazon Price Checker",
+  "version": "0.3.0",
+  "description": "Tells you whether the Amazon price you're looking at is higher or lower than usual (price history from CamelCamelCamel).",
+  "permissions": ["storage"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.amazon.it/*",
+        "https://www.amazon.de/*",
+        "https://www.amazon.fr/*",
+        "https://www.amazon.es/*",
+        "https://www.amazon.co.uk/*",
+        "https://www.amazon.com/*",
+        "https://www.amazon.ca/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://camelcamelcamel.com/product/*",
+        "https://*.camelcamelcamel.com/product/*"
+      ],
+      "js": ["camel.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

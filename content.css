@@ -1,0 +1,55 @@
+#apc-box {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 2147483647;
+  width: 260px;
+  font: 13px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1b1b1b;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.18);
+  overflow: hidden;
+}
+#apc-box .apc-head {
+  padding: 10px 12px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#apc-box .apc-close {
+  cursor: pointer;
+  background: none;
+  border: 0;
+  color: inherit;
+  font-size: 18px;
+  line-height: 1;
+}
+#apc-box .apc-body { padding: 10px 12px; }
+#apc-box .apc-row { display: flex; justify-content: space-between; }
+#apc-box .apc-bar {
+  position: relative;
+  height: 6px;
+  margin: 10px 0 4px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, #1e9e57, #e0b100, #d23c3c);
+}
+#apc-box .apc-dot {
+  position: absolute;
+  top: -4px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  border-radius: 50%;
+  background: #1b1b1b;
+  border: 2px solid #fff;
+}
+#apc-box .apc-note { color: #666; font-size: 12px; margin-top: 6px; }
+#apc-box a { color: #0a66c2; }
+.apc-green { background: #1e9e57; }
+.apc-yellow { background: #c99a00; }
+.apc-red { background: #d23c3c; }
+.apc-grey { background: #6b6b6b; }
